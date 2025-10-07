@@ -1,0 +1,6 @@
+Sergio,Gutierrez,Madrid,España,28
+Adrian,Perez,Madrid,España,26
+Alba,Nieto,Madrid,España,24
+Juan,Perez,Madrid,España,23
+Pedro,Manel,Madrid,España,32
+Nerea,Gutierrez,Madrid,españa,21
